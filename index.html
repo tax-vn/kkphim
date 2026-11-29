@@ -1421,7 +1421,7 @@
         if (state.autoFullscreen) requestFullscreenEl($('playerContainer'));
 
         if (typeof Hls !== 'undefined' && Hls.isSupported()) {
-          var hls = new Hls({ maxBufferLength: 30, enableWorker: true });
+          var hls = new Hls({ maxBufferLength: 10, enableWorker: false });
           state.hlsInstance = hls;
           hls.loadSource(ep.m3u8);
           hls.attachMedia(video);
