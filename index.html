@@ -976,7 +976,7 @@
     }
 
     function buildApiUrl() {
-      var q = { page: state.page, limit: 24 };
+      var q = { page: state.page, limit: 12 };
       if (state.mode === 'search') {
         q.keyword = state.keyword;
         if (state.filterCategory) q.category = state.filterCategory;
